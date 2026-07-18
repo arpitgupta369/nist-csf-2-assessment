@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+*.db
+
+# Generated assessment output
+csf_profile.png
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

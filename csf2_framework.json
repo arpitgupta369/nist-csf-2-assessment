@@ -1,0 +1,119 @@
+{
+  "framework": "NIST Cybersecurity Framework (CSF) 2.0",
+  "released": "2024",
+  "tiers": {
+    "1": "Tier 1 - Partial",
+    "2": "Tier 2 - Risk Informed",
+    "3": "Tier 3 - Repeatable",
+    "4": "Tier 4 - Adaptive"
+  },
+  "functions": [
+    {
+      "id": "GV",
+      "name": "Govern",
+      "categories": [
+        {"id": "GV.OC", "name": "Organizational Context", "subcategories": [
+          {"id": "GV.OC-01", "text": "The organizational mission is understood and informs cybersecurity risk management"},
+          {"id": "GV.OC-02", "text": "Internal and external stakeholders, and their expectations regarding cybersecurity risk management, are understood"}
+        ]},
+        {"id": "GV.RM", "name": "Risk Management Strategy", "subcategories": [
+          {"id": "GV.RM-01", "text": "Risk management objectives are established and agreed to by organizational stakeholders"}
+        ]},
+        {"id": "GV.RR", "name": "Roles, Responsibilities, and Authorities", "subcategories": [
+          {"id": "GV.RR-01", "text": "Organizational leadership is responsible and accountable for cybersecurity risk"}
+        ]},
+        {"id": "GV.PO", "name": "Policy", "subcategories": [
+          {"id": "GV.PO-01", "text": "Policy for managing cybersecurity risks is established based on organizational context, strategy, and priorities"}
+        ]},
+        {"id": "GV.SC", "name": "Cybersecurity Supply Chain Risk Management", "subcategories": [
+          {"id": "GV.SC-01", "text": "A cybersecurity supply chain risk management program is established and agreed to by organizational stakeholders"}
+        ]}
+      ]
+    },
+    {
+      "id": "ID",
+      "name": "Identify",
+      "categories": [
+        {"id": "ID.AM", "name": "Asset Management", "subcategories": [
+          {"id": "ID.AM-01", "text": "Inventories of hardware managed by the organization are maintained"},
+          {"id": "ID.AM-02", "text": "Inventories of software, services, and systems managed by the organization are maintained"}
+        ]},
+        {"id": "ID.RA", "name": "Risk Assessment", "subcategories": [
+          {"id": "ID.RA-01", "text": "Vulnerabilities in assets are identified, validated, and recorded"},
+          {"id": "ID.RA-05", "text": "Threats, vulnerabilities, likelihoods, and impacts are used to understand inherent risk and inform response prioritization"}
+        ]},
+        {"id": "ID.IM", "name": "Improvement", "subcategories": [
+          {"id": "ID.IM-01", "text": "Improvements are identified from evaluations"}
+        ]}
+      ]
+    },
+    {
+      "id": "PR",
+      "name": "Protect",
+      "categories": [
+        {"id": "PR.AA", "name": "Identity Management, Authentication, and Access Control", "subcategories": [
+          {"id": "PR.AA-01", "text": "Identities and credentials for authorized users, services, and hardware are managed by the organization"},
+          {"id": "PR.AA-05", "text": "Access permissions, entitlements, and authorizations are defined and managed, enforcing least privilege and separation of duties"}
+        ]},
+        {"id": "PR.AT", "name": "Awareness and Training", "subcategories": [
+          {"id": "PR.AT-01", "text": "Personnel are provided with awareness and training so they possess the knowledge and skills to perform general tasks with cybersecurity risks in mind"}
+        ]},
+        {"id": "PR.DS", "name": "Data Security", "subcategories": [
+          {"id": "PR.DS-01", "text": "The confidentiality, integrity, and availability of data-at-rest are protected"},
+          {"id": "PR.DS-02", "text": "The confidentiality, integrity, and availability of data-in-transit are protected"}
+        ]},
+        {"id": "PR.PS", "name": "Platform Security", "subcategories": [
+          {"id": "PR.PS-01", "text": "Configuration management practices are established and applied"}
+        ]},
+        {"id": "PR.IR", "name": "Technology Infrastructure Resilience", "subcategories": [
+          {"id": "PR.IR-01", "text": "Networks and environments are protected from unauthorized logical access and usage"}
+        ]}
+      ]
+    },
+    {
+      "id": "DE",
+      "name": "Detect",
+      "categories": [
+        {"id": "DE.CM", "name": "Continuous Monitoring", "subcategories": [
+          {"id": "DE.CM-01", "text": "Networks and network services are monitored to find potentially adverse events"},
+          {"id": "DE.CM-09", "text": "Computing hardware and software, runtime environments, and their data are monitored to find potentially adverse events"}
+        ]},
+        {"id": "DE.AE", "name": "Adverse Event Analysis", "subcategories": [
+          {"id": "DE.AE-02", "text": "Potentially adverse events are analyzed to better understand associated activities"},
+          {"id": "DE.AE-06", "text": "Information on adverse events is provided to authorized staff and tools"}
+        ]}
+      ]
+    },
+    {
+      "id": "RS",
+      "name": "Respond",
+      "categories": [
+        {"id": "RS.MA", "name": "Incident Management", "subcategories": [
+          {"id": "RS.MA-01", "text": "The incident response plan is executed in coordination with relevant third parties once an incident is declared"}
+        ]},
+        {"id": "RS.AN", "name": "Incident Analysis", "subcategories": [
+          {"id": "RS.AN-03", "text": "Analysis is performed to establish what has taken place during an incident and the root cause of the incident"}
+        ]},
+        {"id": "RS.CO", "name": "Incident Response Reporting and Communication", "subcategories": [
+          {"id": "RS.CO-02", "text": "Internal and external stakeholders are notified of incidents"}
+        ]},
+        {"id": "RS.MI", "name": "Incident Mitigation", "subcategories": [
+          {"id": "RS.MI-01", "text": "Incidents are contained"}
+        ]}
+      ]
+    },
+    {
+      "id": "RC",
+      "name": "Recover",
+      "categories": [
+        {"id": "RC.RP", "name": "Incident Recovery Plan Execution", "subcategories": [
+          {"id": "RC.RP-01", "text": "The recovery portion of the incident response plan is executed once initiated from the incident response process"},
+          {"id": "RC.RP-05", "text": "The integrity of restored assets is verified, systems and services are restored, and normal operating status is confirmed"}
+        ]},
+        {"id": "RC.CO", "name": "Incident Recovery Communication", "subcategories": [
+          {"id": "RC.CO-03", "text": "Recovery activities and progress in restoring operational capabilities are communicated to designated internal and external stakeholders"}
+        ]}
+      ]
+    }
+  ]
+}

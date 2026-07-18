@@ -1,0 +1,6 @@
+# Core functionality (rating, scoring, text report, ASCII chart) uses the
+# Python 3.8+ standard library only.
+#
+# Optional: install matplotlib to render the radar/bar chart as a PNG.
+# Without it the tool falls back to an in-terminal ASCII bar chart.
+matplotlib>=3.5 ; python_version >= "3.8"
